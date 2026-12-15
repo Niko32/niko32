@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+<a href="https://github.com/egorthinks/git-bonsai">
+  <img src="output/bonsai-growth.gif" width="384" alt="A pixel-art bonsai grown from my GitHub history" >
+</a>
+
+<a href="https://github.com/egorthinks/git-bonsai"><img align="right" src="output/bonsai-growth.gif" width="390" alt="A pixel-art bonsai grown from my GitHub history"></a>
+
 <!--
 **Niko32/niko32** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
