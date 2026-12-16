@@ -2,11 +2,9 @@
   <img src="assets/header.svg" width="100%" alt="Hey, I'm Sting. Student at University of Waterloo.">
 </p>
 
-### 🤝 Connect with me
-
 <p align="left">
   <!-- <a href="https://stingzhang.com"><img src="https://img.shields.io/badge/Website-ff5a3c?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Website"></a> --->
-  <a href="https://www.linkedin.com/in/niko-konzack-185313236/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <div align="center" <a href="https://www.linkedin.com/in/niko-konzack-185313236/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
   <!--- <a href="https://discord.gg/X35VPawd8y"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a> ---> </p>
 
 <br clear="both">
