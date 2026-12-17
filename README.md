@@ -1,23 +1,23 @@
-<p align="center">
-  <img src="assets/header.svg" width="100%" alt="Hey, I'm Sting. Student at University of Waterloo.">
-</p>
-
-<p align="left">
-  <!-- <a href="https://stingzhang.com"><img src="https://img.shields.io/badge/Website-ff5a3c?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Website"></a> --->
-  <div align="center" <a href="https://www.linkedin.com/in/niko-konzack-185313236/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-  <!--- <a href="https://discord.gg/X35VPawd8y"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a> ---> </p>
-
-<br clear="both">
-
 <a href="https://github.com/egorthinks/git-bonsai">
-  <img align="right" src="assets/bonsai.gif" width="384" alt="A pixel-art bonsai grown from my GitHub history" />
+  <img align="right" src="assets/bonsai.gif" width="32%" alt="A pixel-art bonsai grown from my GitHub history" />
 </a>
 
+<p align="center">
+  <img src="assets/header.svg" width="64%" alt="Hi, I'm Niko. Software and Data Engineer.">
+</p>
+
+<p align="center">
+  <!-- <a href="https://stingzhang.com"><img src="https://img.shields.io/badge/Website-ff5a3c?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Website"></a> -->
+  <a href="https://www.linkedin.com/in/niko-konzack-185313236/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <!-- <a href="https://discord.gg/X35VPawd8y"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a> -->
+</p>
+
+<br clear="both">
 
 ### 🛠️ Stuff I use
 
 <p align="center">
-  <img width="35%" src="https://skillicons.dev/icons?i=go,rust,python,ts,nodejs,html,css,pytorch,tensorflow,opencv,docker,linux,git,github,astro,figma,grafana,latex,lua,md,neovim,obsidian,php,postgres,sqlitesvelte&perline=6" alt="Go, Rust, Python, TypeScript, Node.js, HTML, CSS, PyTorch, TensorFlow, OpenCV, Docker, Linux, Git, GitHub, Astro, Figma, Grafana, Latex, Lua, Markdown, Neovim, Obsidian, PHP, Postgres, SQLite and Svelte">
+  <img width="100%" src="https://skillicons.dev/icons?i=go,rust,python,ts,nodejs,html,css,pytorch,tensorflow,opencv,docker,linux,git,github,astro,figma,grafana,latex,lua,md,neovim,obsidian,php,postgres,sqlite,svelte&perline=13" alt="Go, Rust, Python, TypeScript, Node.js, HTML, CSS, PyTorch, TensorFlow, OpenCV, Docker, Linux, Git, GitHub, Astro, Figma, Grafana, Latex, Lua, Markdown, Neovim, Obsidian, PHP, Postgres, SQLite and Svelte">
 </p>
 
 ###
